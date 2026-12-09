@@ -47,6 +47,13 @@ GPA 16.55/20 · 7th Semester
 
  *Algorithms & Data Structures, Artificial Intelligence, Software Engineering*
 
+ ## Achievements
+● Top Placement — ICPC Asia Online, 2025  
+● CS50: Introduction to Artificial Intelligence with Python — Harvard University, 2026  
+● CS50: Introduction to Programming with Python — Harvard University, 2026  
+● CS50: Introduction to Databases with SQL — Harvard University, 2026  
+● Certificate of Participation in the 2nd MedAI Summit — MedAI Summit, 2026
+
 ## Languages
 English ★★★★☆ · French ★★★☆☆
 
